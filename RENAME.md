@@ -10,11 +10,18 @@ Repository ini berisi latihan saya dalam mempelajari Python dan Git.
 - OOP
 - Git Dasar
 
+## Tujuan Belajar
+
+- Menguasai Python
+- Menguasai Git dan GitHub
+- Membangun portofolio proyek
+
 ## Cara Menjalankan
 
 ```bash
 python latihan1.py
 ```
+
 
 ## Author
 
